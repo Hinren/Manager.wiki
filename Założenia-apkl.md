@@ -4,3 +4,4 @@ Apka ma służyć optymalizacji pracy. Rzeczy do zrobienia:
 3. Robienie backup bazy bądź podgrywanie jej pod nową nazwą. Hurtowe edytowanie ustawień apki.
 4. Odpalanie skryptów do optymalizacji pracy np z git-em
 5. Sprawne zarządzanie ustawieniami VS. Szybkie podgrywanie i tworzenie snippetów. 
+6. Wykrywanie fragmentów do optymalizację. Zbyt dużo referencji do tego samego kodu. Zbyt dużo parametrów w metodach etc. 
