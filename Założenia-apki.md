@@ -6,3 +6,17 @@ Apka ma służyć optymalizacji pracy. Rzeczy do zrobienia:
 5. Sprawne zarządzanie ustawieniami VS. Szybkie podgrywanie i tworzenie snippetów. 
 6. Wykrywanie fragmentów do optymalizację. Zbyt dużo referencji do tego samego kodu. Zbyt dużo parametrów w metodach etc. 
 7. Pingowanie stron czy działają
+8. Automatyczne opisywanie property, ale tylko niektórych rzeczy, które by szło z automatu wygenerować: 
+np 
+<summary>
+Id of <see creg="Master.DB..."/>
+<seelaso cref = "Entities.Contract" />
+
+dorobić automatyczne generowanie takich opisów 
+
+dać też możliwość opisywania enumów 
+np 
+enumName etc
+0 - opcja 1
+1 - opcja 2
+2 - opcja 3 etc
