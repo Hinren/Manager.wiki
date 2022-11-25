@@ -20,3 +20,5 @@ enumName etc
 0 - opcja 1
 1 - opcja 2
 2 - opcja 3 etc
+
+drugą kwestią jest dodawanie informacji do summary kiedy są użyte atrybuty. Np jeśli jest użyty atrybut Required to powinno automatycznie wygenerować opis że jest to pole wymagane. Tak samo tworzymy obiekty na podstawie danych bazodanowych mapowania etc i jeśli np uzupełnimy nasze podstawowe encje bazodanowe to opis summary powinień się przenieść na inne modele z których te wartości są mapowane. 
