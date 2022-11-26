@@ -23,3 +23,5 @@ enumName etc
 
 drugą kwestią jest dodawanie informacji do summary kiedy są użyte atrybuty. Np jeśli jest użyty atrybut Required to powinno automatycznie wygenerować opis że jest to pole wymagane. Tak samo tworzymy obiekty na podstawie danych bazodanowych mapowania etc i jeśli np uzupełnimy nasze podstawowe encje bazodanowe to opis summary powinień się przenieść na inne modele z których te wartości są mapowane. 
 Jeśli klasa coś implementuje dziedziczy powinno dodawać informacje coś w stylu Implements the < see cref="namespace" />
+
+9. Mechanizm szybkie nauki. Integracja funkcjonalności z ANKI. Założenie jest następujące. Stosując zasadę pareto chcesz szybko uzupełnić słownictwo techniczne w obcym języku by móc szybko je przyswoić. Funkcjonalność działała by następująco, że puszczam jakis dokument do apki, a on wyłuskuje Ci informacje o każdym słowie (bez powtarzania tych samych) na tej podstawie możesz szybko uzupełnić sobie słówka do nauki. Być może jakaś walidacja takiego słownictwa z istniejącymi w aplikacji? Wpięty tranlator, który pokazywałby nowe słówko i jego tłumaczenia? 
