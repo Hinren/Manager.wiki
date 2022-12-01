@@ -27,3 +27,5 @@ Jeśli klasa coś implementuje dziedziczy powinno dodawać informacje coś w sty
 9. Mechanizm szybkie nauki. Integracja funkcjonalności z ANKI. Założenie jest następujące. Stosując zasadę pareto chcesz szybko uzupełnić słownictwo techniczne w obcym języku by móc szybko je przyswoić. Funkcjonalność działała by następująco, że puszczam jakis dokument do apki, a on wyłuskuje Ci informacje o każdym słowie (bez powtarzania tych samych) na tej podstawie możesz szybko uzupełnić sobie słówka do nauki. Być może jakaś walidacja takiego słownictwa z istniejącymi w aplikacji? Wpięty tranlator, który pokazywałby nowe słówko i jego tłumaczenia? 
 
 10. Generowanie dokumentacji kodu. Robienie wykresów, odnośników etc najlepiej w html Temat bardzo szeroki i do obgadania np Doxygen jest takim ciekawym narzędziem. 
+
+11. Szybkie szukanie logów kiedy jest Nlog użyty etc
